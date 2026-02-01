@@ -1,0 +1,12 @@
+---
+description: "Code style rules for TypeScript, NestJS, Next.js, and Solidity."
+alwaysApply: false
+---
+# Code Style Rules
+
+- TypeScript strict mode; avoid `any` and implicit `any`.
+- Define explicit types at module boundaries (DTOs, API inputs/outputs).
+- Frontend: no side effects in render; always handle loading and error states. try add less useEffect if posssible.
+- Backend: keep business logic in services; controllers stay thin.
+- Solidity: use `SafeERC20`, `ReentrancyGuard`, and events for state changes.
+- Avoid inline assembly unless strictly necessary.

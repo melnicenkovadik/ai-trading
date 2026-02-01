@@ -1,0 +1,12 @@
+---
+description: "Security constraints, allowlists, and key handling for contracts and backend."
+alwaysApply: false
+---
+# Security Rules
+
+- Enforce allowlists for DEX routers and tradable tokens in contracts.
+- Only the owner can withdraw; the trader can only execute trades via allowed routers.
+- Use OpenZeppelin `SafeERC20` and `ReentrancyGuard` in contracts.
+- Never log, commit, or expose private keys, API keys, or secrets.
+- Use explicit `chainId` and contract addresses from config.
+- Prefer custom errors or clear `require` messages for all access checks.

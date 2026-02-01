@@ -1,0 +1,24 @@
+---
+alwaysApply: true
+---
+# Project Brief
+
+## Mission
+Build a non-custodial AI trading platform MVP.
+
+## Core Invariants
+- User funds remain inside UserVault at all times.
+- Only the owner can withdraw funds.
+- Trades are executed only via allowed DEX aggregators.
+- Backend never receives custody of user funds.
+- All repository text must be English only.
+
+## Supported Networks
+- Arbitrum
+- Polygon
+- Base
+
+## Non-Goals (MVP)
+- Custodial wallets
+- Admin-only withdrawals
+- Advanced ML models (start with rule-based strategies)

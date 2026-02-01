@@ -1,0 +1,12 @@
+{
+  "name": "ai-trading-platform-mvp",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "blockchain"
+  ],
+  "scripts": {
+    "verify": "bash scripts/verify.sh"
+  }
+}

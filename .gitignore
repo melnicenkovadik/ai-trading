@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+dist/
+build/
+coverage/
+.next/
+out/
+.cache/
+.turbo/
+artifacts/
+cache/
+tmp/
+*.log
+.env
+.env.*

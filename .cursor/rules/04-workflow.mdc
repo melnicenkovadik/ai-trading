@@ -1,0 +1,11 @@
+---
+description: "Workflow guidance on required docs, ADRs, and change hygiene."
+alwaysApply: false
+---
+# Workflow Rules
+
+- Read `PROJECT_OVERVIEW.md`, `ARCHITECTURE.md`, `SECURITY.md`, and `docs/INDEX.md` before coding.
+- Update `docs/INDEX.md` whenever the project structure changes.
+- Record significant decisions in `docs/adr/`.
+- Keep all repository text in English only.
+- Prefer small, reviewable changes and verify with scripts.

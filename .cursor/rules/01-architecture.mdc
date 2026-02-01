@@ -1,0 +1,11 @@
+---
+alwaysApply: true
+---
+# Architecture Rules
+
+- Monorepo structure: `frontend/`, `backend/`, `blockchain/`.
+- Frontend uses REST API for strategy control and status.
+- Deposits and withdrawals are executed directly from the frontend to the blockchain.
+- AI engine lives in the backend and produces trade signals.
+- Trade execution flow: AI -> DexService -> UserVault.executeTrade -> allowed DEX router.
+- Frontend never uses private keys; backend never uses user keys.
