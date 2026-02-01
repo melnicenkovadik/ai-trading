@@ -9,6 +9,7 @@
 - `PROJECT_OVERVIEW.md`
 - `ARCHITECTURE.md`
 - `SECURITY.md`
+- `docs/MVP_MANIFEST.md`
 - `docs/TEST_PLAN.md`
 - `docs/adr/README.md`
 

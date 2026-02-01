@@ -1,7 +1,10 @@
-import type { NextConfig } from "next";
+import dotenv from 'dotenv';
+import type { NextConfig } from 'next';
+import path from 'node:path';
+
+dotenv.config({ path: path.resolve(__dirname, '..', '.env') });
 
 const nextConfig: NextConfig = {
-  /* config options here */
   reactCompiler: true,
   reactStrictMode: true,
 };
